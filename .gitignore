@@ -5,3 +5,7 @@ __pycache__/
 reports/*.csv
 reports/*.md
 reports/*.html
+
+.pytest_tmp/
+.pytest_cache/
+__pycache__/
